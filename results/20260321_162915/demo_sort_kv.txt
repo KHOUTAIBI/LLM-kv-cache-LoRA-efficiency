@@ -1,0 +1,33 @@
+1 -1
+0 -1
+1 -1
+0 -1
+0 -1
+0 0
+0 0
+0 0
+0 0
+0 1
+1 1
+number of parameters: 0.09M
+running on device cuda
+iter_dt 0.00ms; iter 0: train loss 1.10513
+iter_dt 8.71ms; iter 100: train loss 0.14557
+iter_dt 9.61ms; iter 200: train loss 0.07910
+iter_dt 9.04ms; iter 300: train loss 0.01009
+iter_dt 8.55ms; iter 400: train loss 0.02838
+iter_dt 10.66ms; iter 500: train loss 0.02589
+iter_dt 10.18ms; iter 600: train loss 0.04783
+iter_dt 8.43ms; iter 700: train loss 0.04379
+iter_dt 8.41ms; iter 800: train loss 0.01025
+iter_dt 9.31ms; iter 900: train loss 0.02894
+train final score: 5000/5000 = 100.00% correct
+test final score: 5000/5000 = 100.00% correct
+input sequence  : [[0, 0, 2, 1, 0, 1]]
+predicted sorted: [[0, 0, 0, 1, 1, 2]]
+gt sort         : [0, 0, 0, 1, 1, 2]
+matches         : True
+number of parameters: 2.77M
+running on device cuda
+without KV caching: 0.809 +- 0.071 seconds
+with KV caching: 0.749 +- 0.015 seconds
